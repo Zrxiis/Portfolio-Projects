@@ -1,0 +1,3 @@
+Welcome to my about me page, I'm an upcoming software engineer  at The Pennsylvania State University currently toward my Bachelors of Science in Software Engineering. My past career path in Heating Ventilation and Air Conditioning, has given me beneficial skills for my future in software development. 
+
+My own history with coding started when my father, who himself was programmer at the time, introduced me to making simple games with C++, and as the years went on I grew more and more interested in coding and programming. 
